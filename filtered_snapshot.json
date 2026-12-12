@@ -719,20 +719,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/326645",
     "matchReason": "Strong pattern: 'capital llc'"
   },
-  "317866": {
-    "firmName": "811 CAPITAL LLC",
-    "crd": "317866",
-    "city": "BETHESDA",
-    "state": "MD",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/317866",
-    "matchReason": "Strong pattern: 'capital llc'"
-  },
   "283044": {
     "firmName": "AYA CAPITAL, LLC",
     "crd": "283044",
     "city": "SPRINGFIELD",
     "state": "VA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/283044",
+    "matchReason": "Strong pattern: 'capital llc'"
+  },
+  "317866": {
+    "firmName": "811 CAPITAL LLC",
+    "crd": "317866",
+    "city": "BETHESDA",
+    "state": "MD",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/317866",
     "matchReason": "Strong pattern: 'capital llc'"
   },
   "285763": {
@@ -909,14 +909,6 @@
     "city": "SAN JOSE",
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/158211",
-    "matchReason": "Strong pattern: 'capital llc'"
-  },
-  "162502": {
-    "firmName": "RION CAPITAL LLC",
-    "crd": "162502",
-    "city": "NEW YORK",
-    "state": "NY",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/162502",
     "matchReason": "Strong pattern: 'capital llc'"
   },
   "169294": {
@@ -1303,20 +1295,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/325845",
     "matchReason": "Strong pattern: 'capital llc'"
   },
-  "333077": {
-    "firmName": "EREZ CAPITAL LLC",
-    "crd": "333077",
-    "city": "BOSTON",
-    "state": "MA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/333077",
-    "matchReason": "Strong pattern: 'capital llc'"
-  },
   "318637": {
     "firmName": "1128 CAPITAL, LLC",
     "crd": "318637",
     "city": "PLANO",
     "state": "TX",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318637",
+    "matchReason": "Strong pattern: 'capital llc'"
+  },
+  "333077": {
+    "firmName": "EREZ CAPITAL LLC",
+    "crd": "333077",
+    "city": "BOSTON",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/333077",
     "matchReason": "Strong pattern: 'capital llc'"
   },
   "133678": {
@@ -1935,20 +1927,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/150275",
     "matchReason": "Strong pattern: 'capital llc'"
   },
-  "168243": {
-    "firmName": "HANAI CAPITAL, LLC",
-    "crd": "168243",
-    "city": "PACIFIC PALISADES",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/168243",
-    "matchReason": "Strong pattern: 'capital llc'"
-  },
   "317869": {
     "firmName": "STACK CAPITAL, LLC",
     "crd": "317869",
     "city": "DOVER",
     "state": "NH",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/317869",
+    "matchReason": "Strong pattern: 'capital llc'"
+  },
+  "168243": {
+    "firmName": "HANAI CAPITAL, LLC",
+    "crd": "168243",
+    "city": "PACIFIC PALISADES",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/168243",
     "matchReason": "Strong pattern: 'capital llc'"
   },
   "315643": {
@@ -3262,14 +3254,6 @@
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/152396",
     "matchReason": "Score 16: capital group"
-  },
-  "152455": {
-    "firmName": "NETPLUS CAPITAL LLC",
-    "crd": "152455",
-    "city": "NEW YORK",
-    "state": "NY",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/152455",
-    "matchReason": "Strong pattern: 'capital llc'"
   },
   "161619": {
     "firmName": "SOVARNUM CAPITAL L.P.",
@@ -8087,22 +8071,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/332895",
     "matchReason": "Strong pattern: 'capital llc'"
   },
-  "163813": {
-    "firmName": "LYON STREET CAPITAL, LLC",
-    "crd": "163813",
-    "city": "SAUSALITO",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/163813",
-    "matchReason": "Strong pattern: 'capital llc'"
-  },
-  "300269": {
-    "firmName": "WHITNEY PEAK CAPITAL, LP",
-    "crd": "300269",
-    "city": "BOSTON",
-    "state": "MA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/300269",
-    "matchReason": "Strong pattern: 'capital lp'"
-  },
   "330613": {
     "firmName": "ELLIS LEWIS CAPITAL LLC",
     "crd": "330613",
@@ -8126,6 +8094,22 @@
     "state": "PA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/169159",
     "matchReason": "Score 16: capital group"
+  },
+  "163813": {
+    "firmName": "LYON STREET CAPITAL, LLC",
+    "crd": "163813",
+    "city": "SAUSALITO",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/163813",
+    "matchReason": "Strong pattern: 'capital llc'"
+  },
+  "300269": {
+    "firmName": "WHITNEY PEAK CAPITAL, LP",
+    "crd": "300269",
+    "city": "BOSTON",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/300269",
+    "matchReason": "Strong pattern: 'capital lp'"
   },
   "333087": {
     "firmName": "ASHTON GRAY CAPITAL, LLC",
@@ -8543,14 +8527,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318909",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "323893": {
-    "firmName": "DAIMYO CAPITAL PARTNERS",
-    "crd": "323893",
-    "city": "IRVINE",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/323893",
-    "matchReason": "Strong pattern: 'capital partners'"
-  },
   "122680": {
     "firmName": "PENTALPHA CAPITAL GROUP",
     "crd": "122680",
@@ -8566,6 +8542,14 @@
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/109329",
     "matchReason": "Strong pattern: 'capital management'"
+  },
+  "323893": {
+    "firmName": "DAIMYO CAPITAL PARTNERS",
+    "crd": "323893",
+    "city": "IRVINE",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/323893",
+    "matchReason": "Strong pattern: 'capital partners'"
   },
   "295065": {
     "firmName": "KEROGEN CAPITAL LIMITED",
@@ -8599,20 +8583,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/340053",
     "matchReason": "Score 21: capital advisors"
   },
-  "133941": {
-    "firmName": "SHAH CAPITAL MANAGEMENT",
-    "crd": "133941",
-    "city": "RALEIGH",
-    "state": "NC",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/133941",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
   "337663": {
     "firmName": "CHOW CAPITAL MANAGEMENT",
     "crd": "337663",
     "city": "SAN FRANCISCO",
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/337663",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "133941": {
+    "firmName": "SHAH CAPITAL MANAGEMENT",
+    "crd": "133941",
+    "city": "RALEIGH",
+    "state": "NC",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/133941",
     "matchReason": "Strong pattern: 'capital management'"
   },
   "316757": {
@@ -9919,6 +9903,14 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/129898",
     "matchReason": "Strong pattern: 'capital partners'"
   },
+  "337348": {
+    "firmName": "UNBOUND CAPITAL ADVISORS",
+    "crd": "337348",
+    "city": "SAINT AUGUSTINE",
+    "state": "FL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/337348",
+    "matchReason": "Score 21: capital advisors"
+  },
   "333919": {
     "firmName": "CLINE CAPITAL MANAGEMENT",
     "crd": "333919",
@@ -9934,14 +9926,6 @@
     "state": "LA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/325484",
     "matchReason": "Strong pattern: 'capital management'"
-  },
-  "337348": {
-    "firmName": "UNBOUND CAPITAL ADVISORS",
-    "crd": "337348",
-    "city": "SAINT AUGUSTINE",
-    "state": "FL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/337348",
-    "matchReason": "Score 21: capital advisors"
   },
   "135440": {
     "firmName": "PRISM CAPITAL MANAGEMENT",
@@ -13238,14 +13222,6 @@
     "state": "MO",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/168837",
     "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "332050": {
-    "firmName": "ALTURA PRIVATE CAPITAL, LLC",
-    "crd": "332050",
-    "city": "MIAMI",
-    "state": "FL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/332050",
-    "matchReason": "Strong pattern: 'capital llc'"
   },
   "325770": {
     "firmName": "CIVOG CAPITAL ADVISORS, LLC",
@@ -17511,14 +17487,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/331849",
     "matchReason": "Score 15: management llc"
   },
-  "116493": {
-    "firmName": "KRAMER ASSET MANAGEMENT",
-    "crd": "116493",
-    "city": "PERRY",
-    "state": "UT",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/116493",
-    "matchReason": "Strong pattern: 'asset management'"
-  },
   "148289": {
     "firmName": "TEMPUS ASSET MANAGEMENT",
     "crd": "148289",
@@ -17533,6 +17501,14 @@
     "city": "SONOMA",
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/133602",
+    "matchReason": "Strong pattern: 'asset management'"
+  },
+  "116493": {
+    "firmName": "KRAMER ASSET MANAGEMENT",
+    "crd": "116493",
+    "city": "PERRY",
+    "state": "UT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/116493",
     "matchReason": "Strong pattern: 'asset management'"
   },
   "338501": {
@@ -21654,6 +21630,17 @@
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/333745",
     "matchReason": "Strong pattern: 'capital management lp'"
+  },
+  "296281": {
+    "firmName": "SREP CAPITAL MANAGEMENT, LLC",
+    "crd": "296281",
+    "city": "GREENWICH",
+    "state": "CT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/296281",
+    "matchReason": "Strong pattern: 'capital management llc'",
+    "effectiveDate": "12/11/2026",
+    "jurisdiction": "SEC",
+    "statusType": "Terminated"
   },
   "124813": {
     "firmName": "BIG SKY ASSET MANAGEMENT LLC",
@@ -28063,14 +28050,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/149587",
     "matchReason": "Strong pattern: 'asset management llc'"
   },
-  "292445": {
-    "firmName": "ASG INVESTMENT MANAGEMENT, LLC",
-    "crd": "292445",
-    "city": "RENFREW",
-    "state": "PA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/292445",
-    "matchReason": "Strong pattern: 'investment management'"
-  },
   "153022": {
     "firmName": "AQUILO CAPITAL MANAGEMENT, LLC",
     "crd": "153022",
@@ -28087,14 +28066,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/122997",
     "matchReason": "Strong pattern: 'asset management llc'"
   },
-  "166133": {
-    "firmName": "STRINGER ASSET MANAGEMENT, LLC",
-    "crd": "166133",
-    "city": "MEMPHIS",
-    "state": "TN",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/166133",
-    "matchReason": "Strong pattern: 'asset management llc'"
-  },
   "336686": {
     "firmName": "KARANA CAPITAL MANAGEMENT LLC",
     "crd": "336686",
@@ -28102,6 +28073,14 @@
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/336686",
     "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "166133": {
+    "firmName": "STRINGER ASSET MANAGEMENT, LLC",
+    "crd": "166133",
+    "city": "MEMPHIS",
+    "state": "TN",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/166133",
+    "matchReason": "Strong pattern: 'asset management llc'"
   },
   "312962": {
     "firmName": "WESTLAKE ASSET MANAGEMENT, LLC",
@@ -29655,20 +29634,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/145815",
     "matchReason": "Strong pattern: 'asset management llc'"
   },
-  "290065": {
-    "firmName": "WARRINGTON ASSET MANAGEMENT LLC",
-    "crd": "290065",
-    "city": "DALLAS",
-    "state": "TX",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/290065",
-    "matchReason": "Strong pattern: 'asset management llc'"
-  },
   "294072": {
     "firmName": "STAINBROOK ASSET MANAGEMENT LLC",
     "crd": "294072",
     "city": "WESTERVILLE",
     "state": "OH",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/294072",
+    "matchReason": "Strong pattern: 'asset management llc'"
+  },
+  "290065": {
+    "firmName": "WARRINGTON ASSET MANAGEMENT LLC",
+    "crd": "290065",
+    "city": "DALLAS",
+    "state": "TX",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/290065",
     "matchReason": "Strong pattern: 'asset management llc'"
   },
   "150914": {
@@ -30669,14 +30648,6 @@
     "city": "CORAL GABLES",
     "state": "FL",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/107119",
-    "matchReason": "Strong pattern: 'asset management'"
-  },
-  "309837": {
-    "firmName": "RESONANCE ASSET MANAGEMENT LIMITED",
-    "crd": "309837",
-    "city": "LONDON",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/309837",
     "matchReason": "Strong pattern: 'asset management'"
   },
   "282986": {
@@ -32071,6 +32042,22 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/145421",
     "matchReason": "Strong pattern: 'asset management'"
   },
+  "153986": {
+    "firmName": "WESTERN ASSET MANAGEMENT COMPANY DISTRIBUIDORA DE T\u00cdTULOS E VALO",
+    "crd": "153986",
+    "city": "SAO PAULO",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/153986",
+    "matchReason": "Strong pattern: 'asset management'"
+  },
+  "114924": {
+    "firmName": "PARALLAX INVESTMENTS, LLC",
+    "crd": "114924",
+    "city": "HOUSTON",
+    "state": "TX",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/114924",
+    "matchReason": "Score 14: investments llc"
+  },
   "107800": {
     "firmName": "COZAD WESTCHESTER AGRICULTURAL ASSET MANAGEMENT PARTNERSHIP",
     "crd": "107800",
@@ -32127,14 +32114,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/169679",
     "matchReason": "Strong pattern: 'investment management'"
   },
-  "167862": {
-    "firmName": "PARKSIDE CAPITAL ADVISORS, LLC",
-    "crd": "167862",
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/167862",
-    "matchReason": "Score 23: capital advisors"
-  },
   "106939": {
     "firmName": "GENERAL MOTORS INVESTMENT MANAGEMENT CORPORATION",
     "crd": "106939",
@@ -32150,6 +32129,14 @@
     "state": "WA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/159070",
     "matchReason": "Strong pattern: 'investment management'"
+  },
+  "167862": {
+    "firmName": "PARKSIDE CAPITAL ADVISORS, LLC",
+    "crd": "167862",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/167862",
+    "matchReason": "Score 23: capital advisors"
   },
   "107569": {
     "firmName": "OPUS INVESTMENT MANAGEMENT, INC.",
@@ -33647,14 +33634,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/164745",
     "matchReason": "Score 14: investments llc"
   },
-  "114924": {
-    "firmName": "PARALLAX INVESTMENTS, LLC",
-    "crd": "114924",
-    "city": "HOUSTON",
-    "state": "TX",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/114924",
-    "matchReason": "Score 14: investments llc"
-  },
   "144987": {
     "firmName": "KEVIN BAY INVESTMENTS, LLC",
     "crd": "144987",
@@ -34614,6 +34593,14 @@
     "state": "LA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/321766",
     "matchReason": "Strong pattern: 'partners llc'"
+  },
+  "292445": {
+    "firmName": "ASG INVESTMENT MANAGEMENT, LLC",
+    "crd": "292445",
+    "city": "RENFREW",
+    "state": "PA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/292445",
+    "matchReason": "Strong pattern: 'investment management'"
   },
   "323172": {
     "firmName": "FROST INVESTMENT PARTNERS, LLC",
@@ -36071,6 +36058,14 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/305304",
     "matchReason": "Strong pattern: 'partners lp'"
   },
+  "284181": {
+    "firmName": "ACTIVE INVESTMENT MANAGEMENT, LLC",
+    "crd": "284181",
+    "city": "CLERMONT",
+    "state": "FL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/284181",
+    "matchReason": "Strong pattern: 'investment management'"
+  },
   "284111": {
     "firmName": "DASHIL BAY INVESTMENT MANAGEMENT",
     "crd": "284111",
@@ -36855,14 +36850,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/164126",
     "matchReason": "Strong pattern: 'investment management'"
   },
-  "114466": {
-    "firmName": "MULLINS INVESTMENT MANAGEMENT, INC.",
-    "crd": "114466",
-    "city": "IDENVER",
-    "state": "CO",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/114466",
-    "matchReason": "Strong pattern: 'investment management'"
-  },
   "112200": {
     "firmName": "W1M INVESTMENT MANAGEMENT LIMITED",
     "crd": "112200",
@@ -36870,6 +36857,14 @@
     "state": "",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/112200",
     "matchReason": "Strong pattern: 'investment management limited'"
+  },
+  "114466": {
+    "firmName": "MULLINS INVESTMENT MANAGEMENT, INC.",
+    "crd": "114466",
+    "city": "IDENVER",
+    "state": "CO",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/114466",
+    "matchReason": "Strong pattern: 'investment management'"
   },
   "338867": {
     "firmName": "TILLMAN INVESTMENT MANAGEMENT, LLC",
@@ -37165,14 +37160,6 @@
     "city": "SAINT PETERSBURG",
     "state": "FL",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/121970",
-    "matchReason": "Strong pattern: 'investment management'"
-  },
-  "143780": {
-    "firmName": "AEQUITAS INVESTMENT MANAGEMENT, LLC",
-    "crd": "143780",
-    "city": "LAKE OSWEGO",
-    "state": "OR",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/143780",
     "matchReason": "Strong pattern: 'investment management'"
   },
   "143242": {
@@ -41159,20 +41146,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/301762",
     "matchReason": "Strong pattern: 'partners llc'"
   },
-  "226615": {
-    "firmName": "MEGHALAYA PARTNERS, L.P.",
-    "crd": "226615",
-    "city": "GREENWICH",
-    "state": "CT",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/226615",
-    "matchReason": "Strong pattern: 'partners lp'"
-  },
   "315416": {
     "firmName": "IRRADIANT PARTNERS, LP",
     "crd": "315416",
     "city": "SANTA MONICA",
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/315416",
+    "matchReason": "Strong pattern: 'partners lp'"
+  },
+  "226615": {
+    "firmName": "MEGHALAYA PARTNERS, L.P.",
+    "crd": "226615",
+    "city": "GREENWICH",
+    "state": "CT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/226615",
     "matchReason": "Strong pattern: 'partners lp'"
   },
   "140494": {
@@ -44343,6 +44330,17 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/316599",
     "matchReason": "Strong pattern: 'capital partners'"
   },
+  "297858": {
+    "firmName": "SANDBOX FINANCIAL PARTNERS, LLC",
+    "crd": "297858",
+    "city": "BETHESDA",
+    "state": "MD",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/297858",
+    "matchReason": "Strong pattern: 'partners llc'",
+    "effectiveDate": "12/11/2026",
+    "jurisdiction": "SEC",
+    "statusType": "Terminated"
+  },
   "134068": {
     "firmName": "CEDAR HILL CAPITAL PARTNERS, LLC",
     "crd": "134068",
@@ -45607,14 +45605,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/144261",
     "matchReason": "Strong pattern: 'partners llc'"
   },
-  "159346": {
-    "firmName": "ROSENTHAL PARTNERS CAPITAL ADVISORS LLC",
-    "crd": "159346",
-    "city": "MISHAWAKA",
-    "state": "IN",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/159346",
-    "matchReason": "Score 23: capital advisors"
-  },
   "283589": {
     "firmName": "RIVERROCK EUROPEAN CAPITAL PARTNERS LLP",
     "crd": "283589",
@@ -45887,20 +45877,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/142367",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "108696": {
-    "firmName": "THOMAS WEISEL CAPITAL MANAGEMENT LLC",
-    "crd": "108696",
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/108696",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "143872": {
     "firmName": "GLENVILLE CAPITAL MANAGEMENT, LLC",
     "crd": "143872",
     "city": "ARDSLEY",
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/143872",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "108696": {
+    "firmName": "THOMAS WEISEL CAPITAL MANAGEMENT LLC",
+    "crd": "108696",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/108696",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "321080": {
@@ -45927,6 +45917,14 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/163460",
     "matchReason": "Score 23: capital advisors"
   },
+  "281791": {
+    "firmName": "AVENTICUM CAPITAL MANAGEMENT (SWITZERLAND) LTD",
+    "crd": "281791",
+    "city": "ZURICH",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/281791",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
   "160013": {
     "firmName": "MISTRAL CAPITAL MANAGEMENT, LLC",
     "crd": "160013",
@@ -45942,14 +45940,6 @@
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/175192",
     "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "281791": {
-    "firmName": "AVENTICUM CAPITAL MANAGEMENT (SWITZERLAND) LTD",
-    "crd": "281791",
-    "city": "ZURICH",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/281791",
-    "matchReason": "Strong pattern: 'capital management'"
   },
   "163091": {
     "firmName": "KNIGHT'S BRIDGE CAPITAL MANAGEMENT, L.P.",
@@ -47423,6 +47413,14 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/170460",
     "matchReason": "Score 23: capital advisors"
   },
+  "155172": {
+    "firmName": "PERSONAL CAPITAL ADVISORS CORPORATION",
+    "crd": "155172",
+    "city": "GREENWOOD VILLAGE",
+    "state": "CO",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/155172",
+    "matchReason": "Score 21: capital advisors"
+  },
   "281466": {
     "firmName": "NORTHWEST PASSAGE CAPITAL ADVISORS LLC",
     "crd": "281466",
@@ -47719,14 +47717,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/300339",
     "matchReason": "Score 15: management llc"
   },
-  "284414": {
-    "firmName": "SALTSTONE CAPITAL MANAGEMENT, LLC",
-    "crd": "284414",
-    "city": "DALLAS",
-    "state": "TX",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/284414",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "147994": {
     "firmName": "APOLLO COMMODITIES MANAGEMENT, L.P.",
     "crd": "147994",
@@ -47734,6 +47724,14 @@
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/147994",
     "matchReason": "Score 15: management lp"
+  },
+  "284414": {
+    "firmName": "SALTSTONE CAPITAL MANAGEMENT, LLC",
+    "crd": "284414",
+    "city": "DALLAS",
+    "state": "TX",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/284414",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "164069": {
     "firmName": "SEASTONE CAPITAL MANAGEMENT, L.P.",
@@ -47791,12 +47789,12 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/168076",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "164302": {
-    "firmName": "MIDWOOD CAPITAL MANAGEMENT LLC",
-    "crd": "164302",
-    "city": "CHESTNUT HILL",
-    "state": "MA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/164302",
+  "160775": {
+    "firmName": "BAKER STREET CAPITAL MANAGEMENT, LLC",
+    "crd": "160775",
+    "city": "LOS ANGELES",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/160775",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "156631": {
@@ -47807,14 +47805,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/156631",
     "matchReason": "Strong pattern: 'capital management lp'"
   },
-  "160775": {
-    "firmName": "BAKER STREET CAPITAL MANAGEMENT, LLC",
-    "crd": "160775",
-    "city": "LOS ANGELES",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/160775",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "158880": {
     "firmName": "KAMUNTING STREET CAPITAL MANAGEMENT, L.P.",
     "crd": "158880",
@@ -47822,6 +47812,30 @@
     "state": "FL",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/158880",
     "matchReason": "Strong pattern: 'capital management lp'"
+  },
+  "170489": {
+    "firmName": "MILLVILLE OPPORTUNITIES MANAGEMENT, LLC",
+    "crd": "170489",
+    "city": "NEW YORK",
+    "state": "NY",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/170489",
+    "matchReason": "Score 15: management llc"
+  },
+  "161668": {
+    "firmName": "EVOLUTION CAPITAL MANAGEMENT LLC",
+    "crd": "161668",
+    "city": "CRYSTAL BAY",
+    "state": "NV",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/161668",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "139073": {
+    "firmName": "DELLACAMERA CAPITAL MANAGEMENT, LLC",
+    "crd": "139073",
+    "city": "STAMFORD",
+    "state": "CT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/139073",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "164811": {
     "firmName": "TIDE POINT CAPITAL MANAGEMENT, LP",
@@ -48711,14 +48725,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/130097",
     "matchReason": "Score 15: management llc"
   },
-  "161668": {
-    "firmName": "EVOLUTION CAPITAL MANAGEMENT LLC",
-    "crd": "161668",
-    "city": "CRYSTAL BAY",
-    "state": "NV",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/161668",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "169933": {
     "firmName": "BARDIN HILL ARBITRAGE IC MANAGEMENT LP",
     "crd": "169933",
@@ -48766,6 +48772,17 @@
     "state": "PA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/324713",
     "matchReason": "Score 15: management lp"
+  },
+  "326367": {
+    "firmName": "DEMOPOLIS EQUITY MANAGEMENT, LLC",
+    "crd": "326367",
+    "city": "JERSEY CITY",
+    "state": "NJ",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/326367",
+    "matchReason": "Score 15: management llc",
+    "effectiveDate": "12/11/2026",
+    "jurisdiction": "SEC",
+    "statusType": "ERA - Withdrawn"
   },
   "126689": {
     "firmName": "EQUITYBRIEF CAPITAL MANAGEMENT",
@@ -48886,6 +48903,14 @@
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/165444",
     "matchReason": "Score 16: capital group"
+  },
+  "289932": {
+    "firmName": "LUCAS GROUP CAPITAL MANAGEMENT, LLC",
+    "crd": "289932",
+    "city": "TULSA",
+    "state": "OK",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/289932",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "168027": {
     "firmName": "ZONIS CAPITAL MANAGEMENT GROUP, LLC",
@@ -49431,22 +49456,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/134137",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "113256": {
-    "firmName": "PALADIN CAPITAL MANAGEMENT, LLC",
-    "crd": "113256",
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/113256",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "116071": {
-    "firmName": "LUDEMAN CAPITAL MANAGEMENT, INC.",
-    "crd": "116071",
-    "city": "FERNDALE",
-    "state": "WA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/116071",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
   "120572": {
     "firmName": "HEPBURN CAPITAL MANAGEMENT, LLC",
     "crd": "120572",
@@ -49886,6 +49895,14 @@
     "state": "AZ",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/161883",
     "matchReason": "Strong pattern: 'capital management'"
+  },
+  "164302": {
+    "firmName": "MIDWOOD CAPITAL MANAGEMENT LLC",
+    "crd": "164302",
+    "city": "CHESTNUT HILL",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/164302",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "164941": {
     "firmName": "SKYSTONE CAPITAL MANAGEMENT LP",
@@ -50759,20 +50776,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/108182",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "136504": {
-    "firmName": "VENTURA CAPITAL MANAGEMENT, LLC",
-    "crd": "136504",
-    "city": "ST. GEORGE",
-    "state": "UT",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/136504",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "124697": {
     "firmName": "VOYAGER CAPITAL MANAGEMENT, LLC",
     "crd": "124697",
     "city": "LAKE GENEVA",
     "state": "WI",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/124697",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "136504": {
+    "firmName": "VENTURA CAPITAL MANAGEMENT, LLC",
+    "crd": "136504",
+    "city": "ST. GEORGE",
+    "state": "UT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/136504",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "110126": {
@@ -50847,14 +50864,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/122520",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "286000": {
-    "firmName": "TRAWLER CAPITAL MANAGEMENT LLC",
-    "crd": "286000",
-    "city": "HOBE SOUND",
-    "state": "FL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/286000",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "111623": {
     "firmName": "PERRITT CAPITAL MANAGEMENT INC",
     "crd": "111623",
@@ -50862,6 +50871,14 @@
     "state": "IL",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/111623",
     "matchReason": "Strong pattern: 'capital management'"
+  },
+  "286000": {
+    "firmName": "TRAWLER CAPITAL MANAGEMENT LLC",
+    "crd": "286000",
+    "city": "HOBE SOUND",
+    "state": "FL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/286000",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "337966": {
     "firmName": "STELLAR CAPITAL MANAGEMENT LLC",
@@ -50933,6 +50950,22 @@
     "city": "NAPLES",
     "state": "FL",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/300111",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "299312": {
+    "firmName": "PSALION CAPITAL MANAGEMENT, LLC",
+    "crd": "299312",
+    "city": "LA JOLLA",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/299312",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "288974": {
+    "firmName": "NEW WAVE CAPITAL MANAGEMENT LLC",
+    "crd": "288974",
+    "city": "LANCASTER",
+    "state": "PA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/288974",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "289544": {
@@ -52319,20 +52352,20 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/312452",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "310755": {
-    "firmName": "TAMARACK CAPITAL MANAGEMENT, LLC",
-    "crd": "310755",
-    "city": "GRAND RAPIDS",
-    "state": "MI",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/310755",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "281819": {
     "firmName": "MAGISTER CAPITAL MANAGEMENT, LLC",
     "crd": "281819",
     "city": "SAN RAMON",
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/281819",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "310755": {
+    "firmName": "TAMARACK CAPITAL MANAGEMENT, LLC",
+    "crd": "310755",
+    "city": "GRAND RAPIDS",
+    "state": "MI",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/310755",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "288282": {
@@ -53359,6 +53392,142 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/145290",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
+  "117283": {
+    "firmName": "CAPITAL MANAGEMENT RESOURCES, LLC",
+    "crd": "117283",
+    "city": "PORT ORCHARD",
+    "state": "WA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/117283",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "125625": {
+    "firmName": "COGNITION CAPITAL MANAGEMENT, LLC",
+    "crd": "125625",
+    "city": "ROWLEY",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/125625",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "135931": {
+    "firmName": "BRUGGEMAN CAPITAL MANAGEMENT, INC.",
+    "crd": "135931",
+    "city": "DANA POINT",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/135931",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "117234": {
+    "firmName": "SUNDSTROM CAPITAL MANAGEMENT INC.",
+    "crd": "117234",
+    "city": "AUBURN",
+    "state": "WA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/117234",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "113755": {
+    "firmName": "TRADITION CAPITAL MANAGEMENT LLC",
+    "crd": "113755",
+    "city": "SUMMIT",
+    "state": "NJ",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/113755",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "128632": {
+    "firmName": "STRATEGIC CAPITAL MANAGEMENT, LLC",
+    "crd": "128632",
+    "city": "WALTHAM",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/128632",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "151989": {
+    "firmName": "ROCKHAVEN CAPITAL MANAGEMENT, LLC",
+    "crd": "151989",
+    "city": "PITTSBURGH",
+    "state": "PA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/151989",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "315853": {
+    "firmName": "RIDGELINE CAPITAL MANAGEMENT, LLC",
+    "crd": "315853",
+    "city": "MEMPHIS",
+    "state": "TN",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/315853",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "319098": {
+    "firmName": "CONCOURSE CAPITAL MANAGEMENT LLC",
+    "crd": "319098",
+    "city": "ATLANTA",
+    "state": "GA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/319098",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "318803": {
+    "firmName": "CULLEN CIOFFI CAPITAL MANAGEMENT",
+    "crd": "318803",
+    "city": "OXFORD",
+    "state": "OH",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318803",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "318173": {
+    "firmName": "PLAINTEXT CAPITAL MANAGEMENT  LLC",
+    "crd": "318173",
+    "city": "BROOKLYN",
+    "state": "NY",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318173",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "318282": {
+    "firmName": "NORTHBANK CAPITAL MANAGEMENT, LLC",
+    "crd": "318282",
+    "city": "KETCHUM",
+    "state": "ID",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318282",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "305868": {
+    "firmName": "MAINSTONE CAPITAL MANAGEMENT LLC",
+    "crd": "305868",
+    "city": "BOSTON",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/305868",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "317641": {
+    "firmName": "EPISTEMIC CAPITAL MANAGEMENT, LLC",
+    "crd": "317641",
+    "city": "GAITHERSBURG",
+    "state": "MD",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/317641",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "281927": {
+    "firmName": "PARKWORTH CAPITAL MANAGEMENT LLC",
+    "crd": "281927",
+    "city": "RALEIGH",
+    "state": "NC",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/281927",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "282397": {
+    "firmName": "WHITEWOOD CAPITAL MANAGEMENT, LLC",
+    "crd": "282397",
+    "city": "BOCA RATON",
+    "state": "FL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/282397",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "283994": {
+    "firmName": "HENDRICKS CAPITAL MANAGEMENT LLC",
+    "crd": "283994",
+    "city": "TULSA",
+    "state": "OK",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/283994",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
   "284287": {
     "firmName": "NORTHSTAR CAPITAL MANAGEMENT LLC",
     "crd": "284287",
@@ -53567,13 +53736,13 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/169126",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "127372": {
-    "firmName": "CAPITAL PORTFOLIO MANAGEMENT L.L.C.",
-    "crd": "127372",
-    "city": "TOPEKA",
-    "state": "KS",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/127372",
-    "matchReason": "Score 18: management llc"
+  "167606": {
+    "firmName": "HAMMELMAN CAPITAL MANAGEMENT LLC",
+    "crd": "167606",
+    "city": "HIDDEN HILLS",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/167606",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "338170": {
     "firmName": "EVOLUTION CAPITAL MANAGEMENT LLC",
@@ -53583,13 +53752,13 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/338170",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "167606": {
-    "firmName": "HAMMELMAN CAPITAL MANAGEMENT LLC",
-    "crd": "167606",
-    "city": "HIDDEN HILLS",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/167606",
-    "matchReason": "Strong pattern: 'capital management llc'"
+  "127372": {
+    "firmName": "CAPITAL PORTFOLIO MANAGEMENT L.L.C.",
+    "crd": "127372",
+    "city": "TOPEKA",
+    "state": "KS",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/127372",
+    "matchReason": "Score 18: management llc"
   },
   "332543": {
     "firmName": "FORTUNAFI CAPITAL MANAGEMENT LLC",
@@ -53631,14 +53800,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/125945",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "318705": {
-    "firmName": "ASHEVILLE CAPITAL MANAGEMENT, LLC",
-    "crd": "318705",
-    "city": "ALEXANDER",
-    "state": "NC",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318705",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "114550": {
     "firmName": "PROVIDENT CAPITAL MANAGEMENT, INC.",
     "crd": "114550",
@@ -53646,6 +53807,14 @@
     "state": "TX",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/114550",
     "matchReason": "Strong pattern: 'capital management'"
+  },
+  "318705": {
+    "firmName": "ASHEVILLE CAPITAL MANAGEMENT, LLC",
+    "crd": "318705",
+    "city": "ALEXANDER",
+    "state": "NC",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318705",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "311023": {
     "firmName": "TREEHOUSE CAPITAL MANAGEMENT, LLC",
@@ -53671,14 +53840,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/304817",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "139303": {
-    "firmName": "CANTILLON CAPITAL MANAGEMENT LLP",
-    "crd": "139303",
-    "city": "LONDON",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/139303",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
   "137895": {
     "firmName": "CANTILLON CAPITAL MANAGEMENT LLC",
     "crd": "137895",
@@ -53686,6 +53847,14 @@
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/137895",
     "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "139303": {
+    "firmName": "CANTILLON CAPITAL MANAGEMENT LLP",
+    "crd": "139303",
+    "city": "LONDON",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/139303",
+    "matchReason": "Strong pattern: 'capital management'"
   },
   "314158": {
     "firmName": "THIRDLINE CAPITAL MANAGEMENT LLC",
@@ -53773,78 +53942,6 @@
     "city": "SYRACUSE",
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/143414",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "157280": {
-    "firmName": "BLUE SKIES CAPITAL MANAGEMENT, LLC",
-    "crd": "157280",
-    "city": "BOISE",
-    "state": "ID",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/157280",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "154415": {
-    "firmName": "BOOTH CREEK CAPITAL MANAGEMENT LP",
-    "crd": "154415",
-    "city": "AVON",
-    "state": "CO",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/154415",
-    "matchReason": "Strong pattern: 'capital management lp'"
-  },
-  "173183": {
-    "firmName": "MYERS PARK CAPITAL MANAGEMENT, LLC",
-    "crd": "173183",
-    "city": "CHARLOTTE",
-    "state": "NC",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/173183",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "169858": {
-    "firmName": "BAY BRIDGE CAPITAL MANAGEMENT, LLC",
-    "crd": "169858",
-    "city": "ANNAPOLIS",
-    "state": "MD",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/169858",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "172005": {
-    "firmName": "SCB GLOBAL CAPITAL MANAGEMENT, LLC",
-    "crd": "172005",
-    "city": "DENVER",
-    "state": "CO",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/172005",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "173827": {
-    "firmName": "LAWTON PARK CAPITAL MANAGEMENT, LP",
-    "crd": "173827",
-    "city": "SOUTHPORT",
-    "state": "CT",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/173827",
-    "matchReason": "Strong pattern: 'capital management lp'"
-  },
-  "318807": {
-    "firmName": "MVP CAPITAL SERIES MANAGEMENT, LLC",
-    "crd": "318807",
-    "city": "FORT LEE",
-    "state": "NJ",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/318807",
-    "matchReason": "Score 18: management llc"
-  },
-  "301860": {
-    "firmName": "ANTORA PEAK CAPITAL MANAGEMENT LP",
-    "crd": "301860",
-    "city": "OVERLAND PARK",
-    "state": "KS",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/301860",
-    "matchReason": "Strong pattern: 'capital management lp'"
-  },
-  "310445": {
-    "firmName": "PIGEON OAK CAPITAL MANAGEMENT, LLC",
-    "crd": "310445",
-    "city": "WOODSTOCK",
-    "state": "IL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/310445",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "310383": {
@@ -54015,6 +54112,30 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/285501",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
+  "123668": {
+    "firmName": "MARK ALLAN CAPITAL MANAGEMENT, LLC",
+    "crd": "123668",
+    "city": "SALEM",
+    "state": "IL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/123668",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "160384": {
+    "firmName": "UNISON CAPITAL MANAGEMENT PTE LTD",
+    "crd": "160384",
+    "city": "SINGAPORE",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/160384",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "291877": {
+    "firmName": "KRILOGY CAPITAL MANAGEMENT II, LLC",
+    "crd": "291877",
+    "city": "ST. LOUIS",
+    "state": "MO",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/291877",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
   "315894": {
     "firmName": "BRIDLE PATH CAPITAL MANAGEMENT, LP",
     "crd": "315894",
@@ -54038,14 +54159,6 @@
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/226603",
     "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "166136": {
-    "firmName": "CONGRESSIONAL CAPITAL MANAGEMENT",
-    "crd": "166136",
-    "city": "WASHINGTON",
-    "state": "DC",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/166136",
-    "matchReason": "Strong pattern: 'capital management'"
   },
   "105005": {
     "firmName": "BARRINGTON CAPITAL MANAGEMENT INC",
@@ -54575,6 +54688,14 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/163215",
     "matchReason": "Strong pattern: 'capital management'"
   },
+  "310063": {
+    "firmName": "PEARLRIDGE CAPITAL MANAGEMENT, LLC",
+    "crd": "310063",
+    "city": "GAINESVILLE",
+    "state": "GA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/310063",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
   "305218": {
     "firmName": "CANDLESTICK CAPITAL MANAGEMENT LP",
     "crd": "305218",
@@ -54583,13 +54704,13 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/305218",
     "matchReason": "Strong pattern: 'capital management lp'"
   },
-  "310063": {
-    "firmName": "PEARLRIDGE CAPITAL MANAGEMENT, LLC",
-    "crd": "310063",
-    "city": "GAINESVILLE",
-    "state": "GA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/310063",
-    "matchReason": "Strong pattern: 'capital management llc'"
+  "143383": {
+    "firmName": "STONEBASIN CAPITAL MANAGEMENT, INC.",
+    "crd": "143383",
+    "city": "BERWICK",
+    "state": "IL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/143383",
+    "matchReason": "Strong pattern: 'capital management'"
   },
   "332532": {
     "firmName": "DISTRICT12 CAPITAL MANAGEMENT, LLC",
@@ -54615,14 +54736,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/170645",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "143383": {
-    "firmName": "STONEBASIN CAPITAL MANAGEMENT, INC.",
-    "crd": "143383",
-    "city": "BERWICK",
-    "state": "IL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/143383",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
   "170751": {
     "firmName": "PHYSICIANS CAPITAL MANAGEMENT LLC",
     "crd": "170751",
@@ -54638,14 +54751,6 @@
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/156534",
     "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "322526": {
-    "firmName": "CARROLLWOOD CAPITAL MANAGEMENT, LP",
-    "crd": "322526",
-    "city": "TAMPA",
-    "state": "FL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/322526",
-    "matchReason": "Strong pattern: 'capital management lp'"
   },
   "324628": {
     "firmName": "ACCELERATOR CAPITAL MANAGEMENT LP",
@@ -54733,14 +54838,6 @@
     "city": "SAINT LOUIS",
     "state": "MO",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/287740",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "289932": {
-    "firmName": "LUCAS GROUP CAPITAL MANAGEMENT, LLC",
-    "crd": "289932",
-    "city": "TULSA",
-    "state": "OK",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/289932",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "289241": {
@@ -55239,14 +55336,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/135949",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "139073": {
-    "firmName": "DELLACAMERA CAPITAL MANAGEMENT, LLC",
-    "crd": "139073",
-    "city": "STAMFORD",
-    "state": "CT",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/139073",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
   "311597": {
     "firmName": "OAKWISE CAPITAL MANAGEMENT LIMITED",
     "crd": "311597",
@@ -55294,6 +55383,70 @@
     "state": "",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/306136",
     "matchReason": "Strong pattern: 'capital management'"
+  },
+  "307710": {
+    "firmName": "BLACKSTREET CAPITAL MANAGEMENT, LLC",
+    "crd": "307710",
+    "city": "BETHESDA",
+    "state": "MD",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/307710",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "309130": {
+    "firmName": "BRONSON MEADOWS CAPITAL MANAGEMENT",
+    "crd": "309130",
+    "city": "FAIRFIELD",
+    "state": "CT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/309130",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "310740": {
+    "firmName": "POINTILLIST CAPITAL MANAGEMENT LLC",
+    "crd": "310740",
+    "city": "BINGHAM FARMS",
+    "state": "MI",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/310740",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "173149": {
+    "firmName": "HUCKLEBERRY CAPITAL MANAGEMENT, LLC",
+    "crd": "173149",
+    "city": "PARAMUS",
+    "state": "NJ",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/173149",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "124861": {
+    "firmName": "SOUNDBRIDGE CAPITAL MANAGEMENT,LLC",
+    "crd": "124861",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/124861",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "312901": {
+    "firmName": "BRIGHTHAVEN CAPITAL MANAGEMENT, LLC",
+    "crd": "312901",
+    "city": "OWENS CROSS ROADS",
+    "state": "AL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/312901",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "329210": {
+    "firmName": "NOVENTA CAPITAL MANAGEMENT LIMITED",
+    "crd": "329210",
+    "city": "DUBAI",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/329210",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "323013": {
+    "firmName": "BRIDGEFIELD CAPITAL MANAGEMENT, LLC",
+    "crd": "323013",
+    "city": "ANNAPOLIS",
+    "state": "MD",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/323013",
+    "matchReason": "Strong pattern: 'capital management llc'"
   },
   "105244": {
     "firmName": "OLD DOMINION CAPITAL MANAGEMENT INC.",
@@ -55669,6 +55822,54 @@
     "city": "TEMECULA",
     "state": "CA",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/312676",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "108274": {
+    "firmName": "WILLIAMSBURG CAPITAL MANAGEMENT INC",
+    "crd": "108274",
+    "city": "WILLIAMSBURG",
+    "state": "VA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/108274",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "109712": {
+    "firmName": "COMMONWEALTH CAPITAL MANAGEMENT LLC",
+    "crd": "109712",
+    "city": "RICHMOND",
+    "state": "VA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/109712",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "290299": {
+    "firmName": "CONFIRMATION CAPITAL MANAGEMENT, LLC",
+    "crd": "290299",
+    "city": "DENVER",
+    "state": "CO",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/290299",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "299626": {
+    "firmName": "SOLITUDE CAPITAL MANAGEMENT LIMITED",
+    "crd": "299626",
+    "city": "GRAND CAYMAN",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/299626",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "165641": {
+    "firmName": "NORTHEASTERN CAPITAL MANAGEMENT, LLC",
+    "crd": "165641",
+    "city": "FAIR HAVEN",
+    "state": "NJ",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/165641",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "168183": {
+    "firmName": "PROSPERITENT CAPITAL MANAGEMENT, LLC",
+    "crd": "168183",
+    "city": "LAGUNA BEACH",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/168183",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
   "174468": {
@@ -56439,6 +56640,62 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/162447",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
+  "169086": {
+    "firmName": "CHERRYSTONE HILL CAPITAL MANAGEMENT LLC",
+    "crd": "169086",
+    "city": "CAMBRIDGE",
+    "state": "MA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/169086",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "297829": {
+    "firmName": "TRILANTIC CAPITAL MANAGEMENT GP LIMITED",
+    "crd": "297829",
+    "city": "ST PETER PORT",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/297829",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "311670": {
+    "firmName": "STEADFAST CAPITAL MANAGEMENT (UK) LIMITED",
+    "crd": "311670",
+    "city": "LONDON",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/311670",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "315378": {
+    "firmName": "CURSIVE STRATEGY CAPITAL MANAGEMENT LLC",
+    "crd": "315378",
+    "city": "LAGUNA BEACH",
+    "state": "CA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/315378",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "305754": {
+    "firmName": "GYON TECHNOLOGIES CAPITAL MANAGEMENT LP",
+    "crd": "305754",
+    "city": "DENVILLE",
+    "state": "NJ",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/305754",
+    "matchReason": "Strong pattern: 'capital management lp'"
+  },
+  "285291": {
+    "firmName": "WINSTON SPRINGER CAPITAL MANAGEMENT, LLC",
+    "crd": "285291",
+    "city": "HOPE",
+    "state": "RI",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/285291",
+    "matchReason": "Strong pattern: 'capital management llc'"
+  },
+  "284500": {
+    "firmName": "COMPOSITE CAPITAL MANAGEMENT (HK) LIMITED",
+    "crd": "284500",
+    "city": "HONG KONG",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/284500",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
   "289582": {
     "firmName": "BLUECREST CAPITAL MANAGEMENT (NEW YORK) LP",
     "crd": "289582",
@@ -56711,14 +56968,6 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/148186",
     "matchReason": "Strong pattern: 'capital management llc'"
   },
-  "172505": {
-    "firmName": "VISION KNIGHT CAPITAL MANAGEMENT COMPANY LIMITED",
-    "crd": "172505",
-    "city": "GRAND CAYMAN",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/172505",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
   "169282": {
     "firmName": "SOMERSET CAPITAL MANAGEMENT SINGAPORE PTE. LTD.",
     "crd": "169282",
@@ -56765,6 +57014,14 @@
     "city": "SINGAPORE",
     "state": "",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/162310",
+    "matchReason": "Strong pattern: 'capital management'"
+  },
+  "172505": {
+    "firmName": "VISION KNIGHT CAPITAL MANAGEMENT COMPANY LIMITED",
+    "crd": "172505",
+    "city": "GRAND CAYMAN",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/172505",
     "matchReason": "Strong pattern: 'capital management'"
   },
   "291551": {
@@ -56863,37 +57120,21 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/297442",
     "matchReason": "Strong pattern: 'capital management'"
   },
-  "125625": {
-    "firmName": "COGNITION CAPITAL MANAGEMENT, LLC",
-    "crd": "125625",
-    "city": "ROWLEY",
-    "state": "MA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/125625",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "155172": {
-    "firmName": "PERSONAL CAPITAL ADVISORS CORPORATION",
-    "crd": "155172",
-    "city": "GREENWOOD VILLAGE",
-    "state": "CO",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/155172",
-    "matchReason": "Score 21: capital advisors"
-  },
-  "305868": {
-    "firmName": "MAINSTONE CAPITAL MANAGEMENT LLC",
-    "crd": "305868",
-    "city": "BOSTON",
-    "state": "MA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/305868",
-    "matchReason": "Strong pattern: 'capital management llc'"
-  },
-  "284181": {
-    "firmName": "ACTIVE INVESTMENT MANAGEMENT, LLC",
-    "crd": "284181",
-    "city": "CLERMONT",
+  "332050": {
+    "firmName": "ALTURA PRIVATE CAPITAL, LLC",
+    "crd": "332050",
+    "city": "MIAMI",
     "state": "FL",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/284181",
-    "matchReason": "Strong pattern: 'investment management'"
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/332050",
+    "matchReason": "Strong pattern: 'capital llc'"
+  },
+  "116071": {
+    "firmName": "LUDEMAN CAPITAL MANAGEMENT, INC.",
+    "crd": "116071",
+    "city": "FERNDALE",
+    "state": "WA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/116071",
+    "matchReason": "Strong pattern: 'capital management'"
   },
   "155557": {
     "firmName": "AMERICAN PORTFOLIO MANAGEMENT, LLC",
@@ -56918,6 +57159,14 @@
     "state": "NY",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/130263",
     "matchReason": "Score 15: management lp"
+  },
+  "281054": {
+    "firmName": "RIDGELINE FINANCIAL MANAGEMENT, LLC",
+    "crd": "281054",
+    "city": "PORT ANGELES",
+    "state": "WA",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/281054",
+    "matchReason": "Score 15: management llc"
   },
   "289408": {
     "firmName": "WATERFRONT FINANCIAL MANAGEMENT LLC",
@@ -56951,45 +57200,37 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/285525",
     "matchReason": "Strong pattern: 'capital lp'"
   },
-  "305754": {
-    "firmName": "GYON TECHNOLOGIES CAPITAL MANAGEMENT LP",
-    "crd": "305754",
-    "city": "DENVILLE",
-    "state": "NJ",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/305754",
+  "154415": {
+    "firmName": "BOOTH CREEK CAPITAL MANAGEMENT LP",
+    "crd": "154415",
+    "city": "AVON",
+    "state": "CO",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/154415",
     "matchReason": "Strong pattern: 'capital management lp'"
   },
-  "160384": {
-    "firmName": "UNISON CAPITAL MANAGEMENT PTE LTD",
-    "crd": "160384",
-    "city": "SINGAPORE",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/160384",
-    "matchReason": "Strong pattern: 'capital management'"
+  "173827": {
+    "firmName": "LAWTON PARK CAPITAL MANAGEMENT, LP",
+    "crd": "173827",
+    "city": "SOUTHPORT",
+    "state": "CT",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/173827",
+    "matchReason": "Strong pattern: 'capital management lp'"
   },
-  "135931": {
-    "firmName": "BRUGGEMAN CAPITAL MANAGEMENT, INC.",
-    "crd": "135931",
-    "city": "DANA POINT",
-    "state": "CA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/135931",
-    "matchReason": "Strong pattern: 'capital management'"
+  "301860": {
+    "firmName": "ANTORA PEAK CAPITAL MANAGEMENT LP",
+    "crd": "301860",
+    "city": "OVERLAND PARK",
+    "state": "KS",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/301860",
+    "matchReason": "Strong pattern: 'capital management lp'"
   },
-  "117234": {
-    "firmName": "SUNDSTROM CAPITAL MANAGEMENT INC.",
-    "crd": "117234",
-    "city": "AUBURN",
-    "state": "WA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/117234",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
-  "108274": {
-    "firmName": "WILLIAMSBURG CAPITAL MANAGEMENT INC",
-    "crd": "108274",
-    "city": "WILLIAMSBURG",
-    "state": "VA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/108274",
-    "matchReason": "Strong pattern: 'capital management'"
+  "322526": {
+    "firmName": "CARROLLWOOD CAPITAL MANAGEMENT, LP",
+    "crd": "322526",
+    "city": "TAMPA",
+    "state": "FL",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/322526",
+    "matchReason": "Strong pattern: 'capital management lp'"
   },
   "289088": {
     "firmName": "SILVER MOUNT CAPITAL LIMITED",
@@ -57038,46 +57279,6 @@
     "state": "",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/317339",
     "matchReason": "Score 16: capital limited"
-  },
-  "329210": {
-    "firmName": "NOVENTA CAPITAL MANAGEMENT LIMITED",
-    "crd": "329210",
-    "city": "DUBAI",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/329210",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
-  "299626": {
-    "firmName": "SOLITUDE CAPITAL MANAGEMENT LIMITED",
-    "crd": "299626",
-    "city": "GRAND CAYMAN",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/299626",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
-  "297829": {
-    "firmName": "TRILANTIC CAPITAL MANAGEMENT GP LIMITED",
-    "crd": "297829",
-    "city": "ST PETER PORT",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/297829",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
-  "311670": {
-    "firmName": "STEADFAST CAPITAL MANAGEMENT (UK) LIMITED",
-    "crd": "311670",
-    "city": "LONDON",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/311670",
-    "matchReason": "Strong pattern: 'capital management'"
-  },
-  "284500": {
-    "firmName": "COMPOSITE CAPITAL MANAGEMENT (HK) LIMITED",
-    "crd": "284500",
-    "city": "HONG KONG",
-    "state": "",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/284500",
-    "matchReason": "Strong pattern: 'capital management'"
   },
   "293507": {
     "firmName": "MEXICAN VARIABLE CAPITAL LIMITED LIABILITY COMPANY",
@@ -57223,6 +57424,14 @@
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/112061",
     "matchReason": "Score 15: management limited"
   },
+  "309837": {
+    "firmName": "RESONANCE ASSET MANAGEMENT LIMITED",
+    "crd": "309837",
+    "city": "LONDON",
+    "state": "",
+    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/309837",
+    "matchReason": "Strong pattern: 'asset management'"
+  },
   "116870": {
     "firmName": "WELLFORD MANAGEMENT LIMITED COMPANY",
     "crd": "116870",
@@ -57278,13 +57487,5 @@
     "state": "",
     "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/289304",
     "matchReason": "Score 15: management limited"
-  },
-  "281054": {
-    "firmName": "RIDGELINE FINANCIAL MANAGEMENT, LLC",
-    "crd": "281054",
-    "city": "PORT ANGELES",
-    "state": "WA",
-    "sourceLink": "https://www.adviserinfo.sec.gov/firm/summary/281054",
-    "matchReason": "Score 15: management llc"
   }
 }
